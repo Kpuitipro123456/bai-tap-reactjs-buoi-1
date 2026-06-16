@@ -7,3 +7,11 @@
     - nav
     - content
     - footer
+
+
+=== Buổi 2 ===
+- Rendering element (Data binding)
+- Handle Event
+- State: Component re-render lại lần mới
+    - Component re-render lại lần mới chỉ khi value thay đổi
+- List Key
