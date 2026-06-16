@@ -1,0 +1,9 @@
+=== Buổi 1 ===
+- SPA (Single Page Application) [ưu điểm không có SEO]
+- Component
+
+- ex-1
+    - header
+    - nav
+    - content
+    - footer
